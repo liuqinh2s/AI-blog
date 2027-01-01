@@ -150,7 +150,12 @@
     {
       "text": "年刊",
       "collapsed": true,
-      "items": []
+      "items": [
+        {
+          "text": "2026",
+          "link": "/digests/yearly/2026"
+        }
+      ]
     }
   ]
 }
